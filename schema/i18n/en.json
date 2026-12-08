@@ -1,0 +1,9 @@
+{
+  "plugin.customscript.name": "Custom Script",
+  "plugin.customscript.description": "Pass notifications to the executable configured by the server administrator.",
+  "plugin.customscript.notify.exitStatus": "Script status argument",
+  "plugin.customscript.notify.exitStatus.option.0": "Success",
+  "plugin.customscript.notify.exitStatus.option.1": "Failure",
+  "plugin.customscript.notify.exitStatus.option.2": "Skipped",
+  "plugin.customscript.notify.exitStatus.help": "Set CERTIMATE_NOTIFY_SCRIPT to an absolute executable path on the host. The script receives the title, message, and selected status (empty when unset)."
+}

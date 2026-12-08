@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "customscript",
+  "category": "notify",
+  "schema": {
+    "columns": [
+      {
+        "name": "exitStatus",
+        "valueType": "select",
+        "labelKey": "plugin.customscript.notify.exitStatus",
+        "options": [
+          {
+            "value": "0",
+            "labelKey": "plugin.customscript.notify.exitStatus.option.0"
+          },
+          {
+            "value": "1",
+            "labelKey": "plugin.customscript.notify.exitStatus.option.1"
+          },
+          {
+            "value": "2",
+            "labelKey": "plugin.customscript.notify.exitStatus.option.2"
+          }
+        ],
+        "extraKey": "plugin.customscript.notify.exitStatus.help"
+      }
+    ]
+  }
+}
