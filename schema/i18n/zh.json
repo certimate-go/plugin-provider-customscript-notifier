@@ -1,0 +1,9 @@
+{
+  "plugin.customscript.name": "自定义脚本",
+  "plugin.customscript.description": "将通知传给服务器管理员配置的可执行文件。",
+  "plugin.customscript.notify.exitStatus": "脚本状态参数",
+  "plugin.customscript.notify.exitStatus.option.0": "成功",
+  "plugin.customscript.notify.exitStatus.option.1": "失败",
+  "plugin.customscript.notify.exitStatus.option.2": "已跳过",
+  "plugin.customscript.notify.exitStatus.help": "在主机上将 CERTIMATE_NOTIFY_SCRIPT 设为可执行文件的绝对路径。脚本依次接收标题、正文和所选状态，未配置时状态为空。"
+}

@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "customscript",
+  "binary": "customscript.exe",
+  "capability": "notify",
+  "description": "Pass notifications to the executable configured by the server administrator.",
+  "display_name_key": "plugin.customscript.name",
+  "icon": "icon.svg",
+  "protocol_version": 4,
+  "provider_type": "customscript",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}
